@@ -1,0 +1,21 @@
+# Configuración local y archivos privados
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+secrets/
+*.log
+*.bak
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+out/
+*.class
+agente_counter.txt
+log_seguridad.txt
